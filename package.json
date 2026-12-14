@@ -1,7 +1,7 @@
 {
   "name": "dsh-prompt-firewall",
-  "version": "0.1.0",
-  "description": "Real-time prompt injection (XPIA), privilege-escalation, and secret-leak firewall for DeepSeek Harness (20us fast-path engine, right-sidebar audit console, /fw-status & /fw-scan).",
+  "version": "0.2.0",
+  "description": "Real-time prompt injection (XPIA), privilege-escalation, secret-leak & custom-regex firewall for DeepSeek Harness (bilingual UI, CSV/JSON audit export, /fw-status, /fw-scan, /fw-sanitize).",
   "type": "module",
   "main": "lib/index.js",
   "exports": {

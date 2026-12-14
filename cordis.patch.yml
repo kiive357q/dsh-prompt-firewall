@@ -1,0 +1,3 @@
+- insert:
+    - id: prompt-firewall
+      name: 'dsh-prompt-firewall'

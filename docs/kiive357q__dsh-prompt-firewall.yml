@@ -1,0 +1,6 @@
+url: https://github.com/kiive357q/dsh-prompt-firewall
+name: kiive357q/dsh-prompt-firewall
+category: security
+description:
+  en: Real-time prompt injection (XPIA), privilege-escalation, and secret-leak firewall with right-sidebar scanner and /fw-* commands for DSH.
+  zh: 实时提示词注入（XPIA）、防提权与密钥防泄漏防火墙，提供右侧栏扫描台、规则矩阵与 /fw-* 零 Token 命令。

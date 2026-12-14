@@ -1,0 +1,26 @@
+.pfw-panel { padding:12px; color:#e6edf8; font:12px/1.5 system-ui,-apple-system,sans-serif; }
+.pfw-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.pfw-row { display:flex; align-items:center; gap:6px; }
+.pfw-panel select, .pfw-panel textarea { background:#0e1524; color:#e6edf8; border:1px solid #ffffff28; border-radius:6px; padding:6px 8px; font:inherit; }
+.pfw-panel textarea { width:100%; box-sizing:border-box; resize:vertical; }
+.pfw-panel button { padding:4px 10px; border-radius:6px; border:1px solid #ffffff26; background:#1a2438; color:#e6edf8; cursor:pointer; font-size:11px; }
+.pfw-primary { background:#2563eb33!important; border-color:#60a5fa88!important; color:#bfdbfe!important; }
+.pfw-check { display:flex; align-items:center; gap:8px; margin-bottom:10px; color:#b7c5df; }
+.pfw-tabs { display:flex; gap:6px; margin-bottom:10px; }
+.pfw-tabs button[aria-pressed="true"] { background:#60a5fa26; border-color:#60a5fa; color:#bfdbfe; }
+.pfw-scan { display:flex; flex-direction:column; gap:8px; }
+.pfw-result { padding:8px 10px; border-radius:8px; border:1px solid #ffffff24; }
+.pfw-result.ok { background:#122b22; border-color:#34d39955; color:#86efac; }
+.pfw-result.bad { background:#35161e; border-color:#f8717166; color:#fecaca; }
+.pfw-finding { margin-top:4px; font-size:11px; }
+.pfw-list { display:flex; flex-direction:column; gap:6px; max-height:360px; overflow-y:auto; }
+.pfw-rule { display:flex; gap:8px; align-items:flex-start; padding:6px 8px; border:1px solid #ffffff1a; border-radius:6px; background:#121928; }
+.pfw-rule small { color:#93a6c8; }
+.pfw-event { padding:7px 9px; border:1px solid #f8717133; border-radius:6px; background:#1b1218; display:flex; flex-direction:column; gap:3px; }
+.pfw-event code { font-size:11px; color:#f9d0d0; word-break:break-all; }
+.pfw-muted { color:#93a6c8; }
+.pfw-notice { margin-top:8px; padding:6px 8px; border-radius:6px; background:#1c2940; color:#93c5fd; font-size:11px; }
+.pfw-mask { position:fixed; inset:0; z-index:9998; background:#00000070; display:grid; place-items:center; padding:16px; }
+.pfw-modal { width:min(540px,100%); background:#0f1624; border:1px solid #2b3a59; border-radius:12px; box-shadow:0 16px 48px #000a; }
+.pfw-tbtn { width:28px; height:28px; display:inline-grid; place-items:center; border:0; border-radius:6px; background:transparent; color:inherit; cursor:pointer; }
+.pfw-tbtn:hover { background:#ffffff14; }
